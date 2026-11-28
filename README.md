@@ -1,16 +1,23 @@
-## Hi there 👋
+# 👋 Hola, soy Luis Rafael Acosta
 
-<!--
-**luisrafael-dev/luisrafael-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Junior Cloud Engineer | Linux & Automation | Google Cloud**
+📍 Las Terrenas, República Dominicana
 
-Here are some ideas to get you started:
+### 🚀 Qué hago
+Automatizo tareas con Linux y Cloud para que los negocios trabajen solos.
+- ✅ Respaldo automático de archivos
+- ✅ Reportes automáticos del sistema
+- ✅ Scripts en Bash que ahorran tiempo
+- ✅ Gestión de permisos y usuarios
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tecnologías
+`Linux` `Bash` `Git` `GitHub` `Google Cloud` `Cloud Storage` `Compute Engine`
+
+### 📂 Proyectos destacados
+- **mi-primer-proyecto** - Automatización en Linux: respaldos, reportes y gestión de archivos.
+
+### 📫 Contáctame
+- GitHub: github.com/luisrafael-dev
+- Ubicación: Las Terrenas, RD
+
+> "No solo aprendo Cloud, construyo soluciones reales con Cloud."
